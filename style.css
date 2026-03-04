@@ -1,0 +1,106 @@
+h1{
+  background-color:red;* {
+                           margin: 0;
+                           padding: 0;
+                           box-sizing: border-box;
+                           font-family: 'Segoe UI', sans-serif;
+                       }
+
+                       body {
+                           background: #0f172a;
+                           color: white;
+                           line-height: 1.6;
+                       }
+
+                       .container {
+                           text-align: center;
+                           padding: 80px 20px;
+                       }
+
+                       header {
+                           background: linear-gradient(135deg, #2563eb, #7c3aed);
+                       }
+
+                       header h1 {
+                           font-size: 48px;
+                       }
+
+                       header p {
+                           margin: 15px 0;
+                           font-size: 20px;
+                       }
+
+                       .btn {
+                           display: inline-block;
+                           padding: 10px 20px;
+                           background: white;
+                           color: #2563eb;
+                           text-decoration: none;
+                           border-radius: 6px;
+                           font-weight: bold;
+                       }
+
+                       nav {
+                           background: #1e293b;
+                           padding: 15px 0;
+                       }
+
+                       nav ul {
+                           list-style: none;
+                           display: flex;
+                           justify-content: center;
+                           gap: 30px;
+                       }
+
+                       nav a {
+                           color: white;
+                           text-decoration: none;
+                           font-weight: bold;
+                       }
+
+                       nav a:hover {
+                           color: #38bdf8;
+                       }
+
+                       .section {
+                           padding: 60px 20px;
+                           max-width: 1000px;
+                           margin: auto;
+                           text-align: center;
+                       }
+
+                       .section h2 {
+                           margin-bottom: 30px;
+                           color: #38bdf8;
+                       }
+
+                       .skills span {
+                           display: inline-block;
+                           background: #2563eb;
+                           padding: 8px 15px;
+                           margin: 5px;
+                           border-radius: 20px;
+                           font-size: 14px;
+                       }
+
+                       .card {
+                           background: #1e293b;
+                           padding: 20px;
+                           margin: 20px auto;
+                           max-width: 600px;
+                           border-radius: 10px;
+                           transition: 0.3s;
+                       }
+
+                       .card:hover {
+                           transform: translateY(-5px);
+                       }
+
+                       footer {
+                           text-align: center;
+                           padding: 20px;
+                           background: #1e293b;
+                           margin-top: 50px;
+                           opacity: 0.7;
+                       }
+}
